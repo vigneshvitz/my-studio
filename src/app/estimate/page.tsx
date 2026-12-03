@@ -609,7 +609,7 @@ export default function EstimatePage() {
 
             <div className="estimate-hero-image">
               <img
-                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85"
+                src="/project_pics/estimate.jpeg"
                 alt="Warm contemporary commercial office interior"
                 fetchPriority="high"
               />

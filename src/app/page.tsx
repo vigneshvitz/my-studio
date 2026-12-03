@@ -16,8 +16,7 @@ const services = [
     tag: "Homes",
     description:
       "Living rooms, bedrooms, kitchens and more, designed to feel comfortable, personal and made for everyday life.",
-    image:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85",
+    image: "/project_pics/9.jpeg",
     alt: "Elegant modern living room interior",
   },
   {
@@ -41,14 +40,12 @@ const concepts = [
   {
     title: "The calm, modern home",
     type: "Home concept",
-    image:
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=85",
+    image: "/project_pics/modern_home.jpeg",
   },
   {
     title: "The bright living space",
     type: "Home concept",
-    image:
-      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1400&q=85",
+    image: "/project_pics/TV_unit_2.jpeg",
   },
 ];
 
@@ -153,7 +150,7 @@ export default function Home() {
             <div className="hero-visual">
               <img
                 className="hero-image"
-                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=90"
+                src="/project_pics/MainPage.jpeg"
                 alt="Warm contemporary commercial workspace"
                 fetchPriority="high"
               />

@@ -80,10 +80,10 @@ const projects = [
     images: [
       "/project_pics/project6/1.jpeg",
       "/project_pics/project6/2.jpg",
-      "/project_pics/project6/3.jpg",
+      "/project_pics/project6/3.jpeg",
       "/project_pics/project6/4.jpg",
       "/project_pics/project6/5.jpg",
-      "/project_pics/project6/6.jpg",
+      "/project_pics/project6/6.jpeg",
     ],
   },
 ];

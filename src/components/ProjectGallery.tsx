@@ -18,6 +18,7 @@ const projects = [
       "/project_pics/project1/2.jpeg",
       "/project_pics/project1/3.jpeg",
       "/project_pics/project1/4.jpeg",
+      "/project_pics/project1/5.jpg",
     ],
   },
   {
@@ -31,6 +32,7 @@ const projects = [
       "/project_pics/project2/3.jpg",
       "/project_pics/project2/4.jpeg",
       "/project_pics/project2/5.jpg",
+      "/project_pics/project2/6.jpeg",
     ],
   },
   {
@@ -43,6 +45,7 @@ const projects = [
       "/project_pics/project3/2.jpg",
       "/project_pics/project3/3.jpg",
       "/project_pics/project3/4.jpg",
+      "/project_pics/project3/5.jpeg",
     ],
   },
   {
@@ -57,6 +60,11 @@ const projects = [
       "/project_pics/project4/4.jpg",
       "/project_pics/project4/5.jpg",
       "/project_pics/project4/6.jpg",
+      "/project_pics/project4/7.jpeg",
+      "/project_pics/project4/8.jpeg",
+      "/project_pics/project4/9.jpg",
+      "/project_pics/project4/10.jpg",
+      "/project_pics/project4/11.jpg",
     ],
   },
   {
@@ -70,6 +78,8 @@ const projects = [
       "/project_pics/project5/3.jpg",
       "/project_pics/project5/4.jpg",
       "/project_pics/project5/5.jpg",
+      "/project_pics/project5/6.jpeg",
+      "/project_pics/project5/7.jpg",
     ],
   },
   {

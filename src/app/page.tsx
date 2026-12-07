@@ -45,7 +45,7 @@ const concepts = [
   {
     title: "The bright living space",
     type: "Home concept",
-    image: "/project_pics/TV_unit_2.jpeg",
+    image: "/project_pics/living_room.jpg",
   },
 ];
 

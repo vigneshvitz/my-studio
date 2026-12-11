@@ -27,9 +27,9 @@ export default function Footer() {
           <p>
             No:C12 Ambattur Estate,west Mogappair, chennai-600037
             <br />
-            Phone:80122 38604
+            Phone:**********
             <br />
-            vrinteriorsvitz@gmail.com
+            design@vrinteriors.org
           </p>
           <Link className="footer-contact-link" href="/contact">
             Book a consultation

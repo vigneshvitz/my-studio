@@ -60,19 +60,19 @@ export default function ContactPage() {
 
               <div className="info-row">
                 <span>Address</span>
-                <p>Your address</p>
+                <p>No:C12 Ambattur Estate,west Mogappair, chennai-600037</p>
               </div>
               <div className="info-row">
                 <span>Phone</span>
                 <p>
-                  <a href="tel:+910000000000">Your number</a>
+                  <a href="tel:+910000000000">**********</a>
                 </p>
               </div>
               <div className="info-row">
                 <span>Email</span>
                 <p>
-                  <a href="mailto:vrinteriorsvitz@gmail.com">
-                    vrinteriorsvitz@gmail.com
+                  <a href="mailto:design@vrinteriors.org">
+                    design@vrinteriors.org
                   </a>
                 </p>
               </div>

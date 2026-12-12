@@ -3,8 +3,8 @@
 import { useState } from "react";
 
 // Shown only if sending fails.
-const EMAIL = "vrinteriorsvitz@gmail.com";
-//const EMAIL = "design@vrinteriors.org";
+// const EMAIL = "vrinteriorsvitz@gmail.com";
+const EMAIL = "design@vrinteriors.org";
 type Status = "idle" | "sending" | "sent" | "failed";
 
 export default function ContactForm() {
